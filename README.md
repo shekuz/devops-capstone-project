@@ -1,4 +1,7 @@
 # devops-capstone-project
+
+![Build Status](https://github.com/shekuz/devops-capstone-project/actions/workflows/ci-build.yaml/badge.svg)
+
 A Customer Accounts RESTful microservice built with Python Flask. It supports creating, reading, updating, deleting and listing customer accounts. It is developed with Agile planning, TDD, CI/CD, Docker and Kubernetes/OpenShift.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
